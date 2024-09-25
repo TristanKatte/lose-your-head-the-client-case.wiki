@@ -1,1 +1,1 @@
-Welcome to the lose-your-head-the-client-case wiki!
+Organiseren en structureren van informatie
